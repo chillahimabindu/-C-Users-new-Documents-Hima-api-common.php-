@@ -1,0 +1,1 @@
+<?php require __DIR__.'/common.php';$id=(int)($_GET['id']??0);$s=db()->prepare('SELECT * FROM crops WHERE id=?');$s->execute([$id]);$c=$s->fetch(PDO::FETCH_ASSOC);if(!$c)json(['error'=>'Crop not found'],404);$x=db()->prepare('SELECT stage_name,sort_order FROM crop_stages WHERE crop_id=? ORDER BY sort_order');$x->execute([$id]);$c['stages']=$x->fetchAll(PDO::FETCH_ASSOC);json($c);

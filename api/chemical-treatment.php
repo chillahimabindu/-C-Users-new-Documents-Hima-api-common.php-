@@ -1,0 +1,1 @@
+<?php require __DIR__.'/common.php';$crop=(int)($_GET['crop_id']??0);$s=db()->prepare('SELECT * FROM chemical_treatments WHERE crop_id=? AND verified_at IS NOT NULL');$s->execute([$crop]);$d=$s->fetchAll(PDO::FETCH_ASSOC);json($d?['data'=>$d]:['data'=>[],'warning'=>'No verified chemical recommendation available.','action'=>'ASK AGRONOMIST']);

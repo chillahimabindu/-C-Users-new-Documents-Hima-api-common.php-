@@ -1,0 +1,1 @@
+<?php require __DIR__.'/common.php';json(['decision'=>'WAIT','risk'=>'HIGH','reason'=>'High probability of rainfall in the next 24 hours.','next_window'=>'Tomorrow morning','recheck_forecast'=>true,'mode'=>'demo']);

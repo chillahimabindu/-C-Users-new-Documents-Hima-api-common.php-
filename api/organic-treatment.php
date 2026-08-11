@@ -1,0 +1,1 @@
+<?php require __DIR__.'/common.php';$crop=(int)($_GET['crop_id']??0);$s=db()->prepare('SELECT * FROM organic_treatments WHERE crop_id=?');$s->execute([$crop]);json(['data'=>$s->fetchAll(PDO::FETCH_ASSOC)]);

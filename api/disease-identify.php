@@ -1,0 +1,1 @@
+<?php require __DIR__.'/common.php';$f=uploadImage();if(demo())json(['mode'=>'demo','problem'=>'Possible Groundnut Leaf Spot','confidence'=>87,'alternatives'=>[['Other fungal disease',8],['Environmental stress',5]]]);json(['error'=>'Live disease identification needs a configured provider profile.','actions'=>['TAKE MORE PHOTOS','MANUAL CHECK','ASK AGRONOMIST']],503);

@@ -1,0 +1,1 @@
+<?php require __DIR__.'/common.php';json(['mode'=>'demo','expected_yield'=>'1.8 tonnes','production_cost'=>48000,'expected_revenue'=>72000,'expected_profit'=>24000,'market_note'=>'Demo market data — no live market provider configured.']);

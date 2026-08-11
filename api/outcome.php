@@ -1,0 +1,1 @@
+<?php require __DIR__.'/common.php';$d=body();$valid=['improved','no_change','worse'];if(!in_array($d['result']??'',$valid,true))json(['error'=>'Choose improved, no_change, or worse.'],422);$s=db()->prepare('INSERT INTO advisory_outcomes(result,feedback) VALUES(?,?)');$s->execute([$d['result'],trim($d['feedback']??'')]);json(['saved'=>true,'follow_up_days'=>[3,7]]);

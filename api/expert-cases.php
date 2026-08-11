@@ -1,0 +1,1 @@
+<?php require __DIR__.'/common.php';$s=db()->query('SELECT id,crop_name,growth_stage,summary,confidence,risk,status,created_at FROM expert_cases ORDER BY created_at DESC');json(['data'=>$s->fetchAll(PDO::FETCH_ASSOC)]);

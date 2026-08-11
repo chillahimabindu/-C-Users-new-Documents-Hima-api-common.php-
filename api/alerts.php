@@ -1,0 +1,1 @@
+<?php require __DIR__.'/common.php';json(['data'=>[['type'=>'weather','title'=>'Heavy rain likely tomorrow','detail'=>'78% probability within 24 hours.'],['type'=>'pest','title'=>'Pest activity nearby','detail'=>'Inspect 5 plants in each field area.']],'mode'=>'demo']);
